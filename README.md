@@ -2,6 +2,8 @@
 
 Restrained pure-white 16:9 academic presentation starter (`python-pptx` + LaTeX Beamer) for conference talks and thesis defenses—zero gradients, zero noisy cards.
 
+![Pure-White Academic Slides Preview](preview_slides.png)
+
 ## Quickstart
 
 ```bash
