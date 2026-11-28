@@ -15,6 +15,7 @@ Or compile `starter_slides.tex` with `pdflatex` (twice).
 
 Need the complete 12-slide thesis/oral defense deck (`Outline`, `Background`, `Objectives`, `Study Design`, `Methods`, `Figure + Takeaways`, `Three-Line Benchmark Table`, `Sensitivity`, `Limitations`, `Conclusions`, `References`) and the modular `beamerthemealcyone.sty` package?
 
-- **Alcyone Academic Presentation Kit**: https://alcyonecraft.gumroad.com/l/academic-presentation-kit
-- **7-in-1 Complete Researcher Suite**: https://alcyonecraft.gumroad.com/l/complete-researcher-suite
-- Use code **`LAUNCH20`** at checkout for an extra **20% off**.
+- **Alcyone Academic Presentation Kit**: https://alcyonecraft.gumroad.com/l/academic-presentation-kit?utm_source=github&utm_medium=readme&utm_campaign=a7_starter
+- **7-in-1 Complete Researcher Suite**: https://alcyonecraft.gumroad.com/l/complete-researcher-suite?utm_source=github&utm_medium=readme&utm_campaign=a7_bundle
+- **Free Browser Utilities (De-AI Linter & 7 pt Font Calibrator)**: https://alcyonecraft.github.io/tools.html?utm_source=github&utm_medium=readme&utm_campaign=a7_tools
+- Use code **`GITHUB20`** at checkout for an extra **20% off** (`LAUNCH20` also active).
