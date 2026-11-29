@@ -1,5 +1,7 @@
 # Alcyone Academic Slides Starter (Free MIT Edition)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24644474.svg)](https://doi.org/10.5281/zenodo.24644474)
+
 Restrained pure-white 16:9 academic presentation starter (`python-pptx` + LaTeX Beamer) for conference talks and thesis defenses—zero gradients, zero noisy cards.
 
 ![Pure-White Academic Slides Preview](preview_slides.png)
