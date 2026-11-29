@@ -1,0 +1,19 @@
+{
+  "title": "Alcyone Academic Slides Starter: Pure-White PPTX and LaTeX Beamer Templates",
+  "upload_type": "software",
+  "license": "MIT",
+  "description": "Programmatic pure-white 16:9 academic presentation deck starter (python-pptx) paired with a zero-gradient LaTeX Beamer theme built for thesis defenses and conference orals. Full deck suite: https://alcyonecraft.pages.dev/",
+  "keywords": [
+    "latex",
+    "beamer",
+    "python-pptx",
+    "academic-presentations",
+    "scientific-communication"
+  ],
+  "creators": [
+    {
+      "name": "Alcyone",
+      "affiliation": "Alcyone Research Craft"
+    }
+  ]
+}
